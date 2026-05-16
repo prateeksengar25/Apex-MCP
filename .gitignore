@@ -1,0 +1,9 @@
+# Salesforce CLI / DX
+.sf/
+.sfdx/
+
+# Editor
+.vscode/
+
+# Documentation
+docs/
